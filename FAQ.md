@@ -4,12 +4,8 @@
 1. 编辑文件，添加以下内容
 > ⚠️**自行替换路径为你的系统中的应用路径**
 ```
-start "" "C:\games\WeGameLauncher\launcher.exe" 
-start "" "C:\Programs Files\ChampR\ChampR.exe"
-```
-如果你需要直接启动 lol 客户端，向以上文件中添加以下内容：
-```
 start "" "C:\games\lol-cn\TCLS\Client.exe"
+start "" "C:\Programs Files\ChampR\ChampR.exe"
 ```
 3. 双击运行 `启动lol.bat`
 
