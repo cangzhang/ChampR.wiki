@@ -11,7 +11,7 @@ start "" "C:\Programs Files\ChampR\ChampR.exe"
 
 # 安装卡在安装进度条
 
-1.卸载 ChampR
+1. 卸载 ChampR
 2. 重新安装
 
 
