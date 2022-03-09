@@ -17,7 +17,8 @@ start "" "C:\Programs Files\ChampR\ChampR.exe"
 
 # 无法弹出天赋弹窗
 
-ChampR 依赖了 powershell, [请确认你的电脑已安装 powershell 并添加到了环境变量中](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.2)
+1. 检查 ChampR 是否被杀毒软件误杀
+1. ChampR 依赖了 powershell, [请确认你的电脑已安装 powershell 并添加到了环境变量中](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.2)
 
 
 # 第一局游戏可以弹出天赋弹窗, 之后不再出现
