@@ -1,3 +1,10 @@
+# 无法拉取出装或天赋
+
+1. 对 `cdn.jsdelivr.net` 启用代理
+2. 前往「设置」, 开启「使用国内服务器获取数据」选项
+<img src="https://user-images.githubusercontent.com/1357073/168810196-a354dc1c-bae8-4bb2-9588-4d96f432c4fb.png" width="300" />
+
+
 # 一键启动 ChampR + LoL
 
 1. 桌面新建文件 `启动lol.bat`
