@@ -1,5 +1,7 @@
 # 无法拉取出装或天赋
 
+> 😎 以下两种方式 **任选其一**
+
 1. 对 `unpkg.com`([v1.2.2+](https://github.com/cangzhang/champ-r/releases/tag/v1.2.2)) ~`cdn.jsdelivr.net`(v1.2.1)~ 启用代理
 2. 前往「设置」, 开启「使用国内服务器获取数据」选项
 <img src="https://user-images.githubusercontent.com/1357073/168810196-a354dc1c-bae8-4bb2-9588-4d96f432c4fb.png" width="300" />
