@@ -1,5 +1,7 @@
 # 无法拉取出装或天赋
 
+> **v1.3.0+ 版本已解决该问题** 
+
 > 😎 以下两种方式 **任选其一**
 
 1. 对 `unpkg.com`([v1.2.2+](https://github.com/cangzhang/champ-r/releases/tag/v1.2.2)) ~`cdn.jsdelivr.net`(v1.2.1)~ 启用代理
