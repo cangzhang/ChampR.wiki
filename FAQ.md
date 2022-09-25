@@ -1,3 +1,8 @@
+# (Tencent server) v12.18, 无法显示天赋推荐
+
+https://github.com/cangzhang/champ-r/issues/215#issuecomment-1257224369
+
+
 # 移动天赋弹窗
 
 在天赋弹窗里按住英雄角色头像移动鼠标, 即可移动弹窗位置
