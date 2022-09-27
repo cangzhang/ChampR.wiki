@@ -28,7 +28,7 @@
 ### 修改回正式服
 1. **将上述文件备份替换回去**，或修改为(**请以备份文件内容为准**)：
 ```xml
-<!-- dir server ip ,port   -->
+<!-- 文件内容可能随时变化，以原文件内容为准 -->
 <Server>
     <DirServer count="5" SuccessfulServerID="1" SuccessfulPort="5223">
         <server1 host="tdir2.lol.qq.com" />
