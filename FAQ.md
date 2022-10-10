@@ -1,3 +1,7 @@
+# 客户端转换完成后，仍偶现无法应用天赋
+
+请在**确保 ChampR 正在运行的情况下**，重新启动 LoL 客户端
+
 # (Tencent server) v12.18, 无法显示天赋推荐
 
 > https://github.com/cangzhang/champ-r/issues/215#issuecomment-1257224369
